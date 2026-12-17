@@ -20,10 +20,10 @@
 ## macOS apps
 
 <div align="center">
-<img src="assets/macos-apps-v2.svg" alt="macOS menu bar apps" width="100%" />
+<img src="assets/macos-apps-v3.svg" alt="macOS menu bar apps" width="100%" />
 </div>
 
-[Bileg](https://github.com/4nand1/bileg) · [Shahagch](https://github.com/4nand1/shahagch) · [Usgeer](https://github.com/4nand1/usgeer) · [TextCrop](https://github.com/4nand1/textcrop) · [Mixi](https://github.com/4nand1/mixi) · [LockLyrics](https://github.com/4nand1/locklyrics-releases)
+[Lunar Calendar](https://github.com/4nand1/mongolian-lunar-calendar) · [File Shrinker](https://github.com/4nand1/file-shrinker) · [Amount Writer](https://github.com/4nand1/mongolian-amount-writer) · [TextCrop](https://github.com/4nand1/textcrop) · [Mixi](https://github.com/4nand1/mixi) · [LockLyrics](https://github.com/4nand1/locklyrics-releases)
 
 ## Featured
 

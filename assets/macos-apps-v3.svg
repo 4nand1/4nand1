@@ -4,15 +4,15 @@
 <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter></defs>
 <rect width="900" height="228" rx="14" fill="url(#bg)"/><g transform="translate(12,12)"><rect width="276" height="96" rx="12" fill="#0f1530" stroke="#2a2f5a"/>
 <rect x="16" y="18" width="4" height="22" rx="2" fill="url(#tx)"/>
-<text x="30" y="35" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Bileg</text>
-<text x="16" y="62" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#c4b5fd">Mongolian lunar calendar</text>
+<text x="30" y="35" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Lunar Calendar</text>
+<text x="16" y="62" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#c4b5fd">Mongolian lunisolar calendar</text>
 <text x="16" y="82" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">Menu bar · macOS</text></g><g transform="translate(306,12)"><rect width="276" height="96" rx="12" fill="#0f1530" stroke="#2a2f5a"/>
 <rect x="16" y="18" width="4" height="22" rx="2" fill="url(#tx)"/>
-<text x="30" y="35" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Shahagch</text>
+<text x="30" y="35" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">File Shrinker</text>
 <text x="16" y="62" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#c4b5fd">Shrink files under 2 MB</text>
 <text x="16" y="82" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">Images &amp; PDFs · works offline</text></g><g transform="translate(600,12)"><rect width="276" height="96" rx="12" fill="#0f1530" stroke="#2a2f5a"/>
 <rect x="16" y="18" width="4" height="22" rx="2" fill="url(#tx)"/>
-<text x="30" y="35" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Usgeer</text>
+<text x="30" y="35" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Amount Writer</text>
 <text x="16" y="62" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#c4b5fd">Amount in words</text>
 <text x="16" y="82" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">Any text field · Mongolian</text></g><g transform="translate(12,120)"><rect width="276" height="96" rx="12" fill="#0f1530" stroke="#2a2f5a"/>
 <rect x="16" y="18" width="4" height="22" rx="2" fill="url(#tx)"/>
