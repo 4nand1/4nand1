@@ -1,76 +1,45 @@
 <div align="center">
 
-<img src="assets/hero-v4.svg" alt="Anandaa" width="100%" />
+<img src="assets/hero-v5.svg" alt="Anandaa: web apps and small native macOS tools, Ulaanbaatar, Mongolia" width="100%" />
 
 <br>
 
-<a href="https://my-introduction-alpha.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:404aarhal@gmail.com"><img src="https://img.shields.io/badge/Email-1a1240?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://my-introduction-alpha.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:404aarhal@gmail.com"><img src="https://img.shields.io/badge/Email-1a1240?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,prisma,git,figma&perline=14" alt="skills" />
+<img src="assets/stats-v2.svg" alt="2.1k contributions in the last 12 months, 6 macOS apps, 5 live web apps, 2 languages" width="100%" />
 
 <br><br>
 
-<img src="assets/stats.svg" alt="stats" width="100%" />
+<img src="assets/sec-apps.svg" alt="01 macOS apps" width="100%" />
 
-</div>
-
-## macOS apps
-
-<div align="center">
-<img src="assets/macos-apps-v3.svg" alt="macOS menu bar apps" width="100%" />
-</div>
+<img src="assets/macos-apps-v4.svg" alt="Native macOS apps: Lunar Calendar, File Shrinker, Amount Writer, TextCrop, Mixi, LockLyrics" width="100%" />
 
 [Lunar Calendar](https://github.com/4nand1/mongolian-lunar-calendar) · [File Shrinker](https://github.com/4nand1/file-shrinker) · [Amount Writer](https://github.com/4nand1/mongolian-amount-writer) · [TextCrop](https://github.com/4nand1/textcrop) · [Mixi](https://github.com/4nand1/mixi) · [LockLyrics](https://github.com/4nand1/locklyrics-releases)
 
-## Featured
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://mindmaze-navy.vercel.app"><img src="assets/mindmaze.jpg" alt="MindMaze" /></a>
-<h3>MindMaze</h3>
-Promotes Mongolian cultural heritage through traditional puzzle games, with an interactive 3D landing page.<br>
-<sub>Next.js · TypeScript · Three.js</sub><br>
-<a href="https://mindmaze-navy.vercel.app">Live</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://food-delivery-zeta-six.vercel.app"><img src="assets/food.jpg" alt="NomNom Food Delivery" /></a>
-<h3>NomNom Food Delivery</h3>
-Food ordering app with a separate REST API, JWT auth and email notifications.<br>
-<sub>Next.js · Express · MongoDB · Zustand</sub><br>
-<a href="https://food-delivery-zeta-six.vercel.app">Live</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://results-five-iota.vercel.app"><img src="assets/results.jpg" alt="Olympiad Results" /></a>
-<h3>Olympiad Results</h3>
-Dashboard of Mongolia's medals at international science olympiads, 2021–2025.<br>
-<sub>Next.js · TypeScript</sub><br>
-<a href="https://results-five-iota.vercel.app">Live</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://ai-img-model.vercel.app"><img src="assets/aiimg.jpg" alt="AI Food Tools" /></a>
-<h3>AI Food Tools</h3>
-Upload a food photo and AI detects the ingredients. Also generates images.<br>
-<sub>Next.js · Gemini API · Transformers.js</sub><br>
-<a href="https://ai-img-model.vercel.app">Live</a>
-</td>
-</tr>
-</table>
+<img src="assets/sec-featured.svg" alt="02 Featured work" width="100%" />
 
-**More:**
-Karaoke Booking (Next.js, Express, MongoDB, Stripe, Clerk, Leaflet) ·
-[AI Quiz Generator](https://quiz-ai-generate.vercel.app) (Gemini, Prisma, PostgreSQL, Clerk)
+<img src="assets/featured.svg" alt="Featured web apps: MindMaze, NomNom Food Delivery, Olympiad Results, AI Food Tools" width="100%" />
 
-## Activity
+**Live:** [MindMaze](https://mindmaze-navy.vercel.app) · [NomNom Food Delivery](https://food-delivery-zeta-six.vercel.app) · [Olympiad Results](https://results-five-iota.vercel.app) · [AI Food Tools](https://ai-img-model.vercel.app) · [AI Quiz Generator](https://quiz-ai-generate.vercel.app)
 
-<div align="center">
+<br>
+
+<img src="assets/sec-stack.svg" alt="03 Toolbox" width="100%" />
+
+<img src="assets/stack.svg" alt="Frontend: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, shadcn/ui. Backend: Node.js, Express, MongoDB, PostgreSQL, Prisma, GraphQL. Native: Swift. AI and tools: Gemini API, Transformers.js, Three.js, Git, Figma, Vercel" width="100%" />
+
+<br><br>
+
+<img src="assets/sec-activity.svg" alt="04 Activity" width="100%" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4nand1/4nand1/output/pacman-contribution-graph-dark.svg" />
-  <img alt="pacman" width="100%" src="https://raw.githubusercontent.com/4nand1/4nand1/output/pacman-contribution-graph.svg" />
+  <img alt="Contribution graph" width="100%" src="https://raw.githubusercontent.com/4nand1/4nand1/output/pacman-contribution-graph.svg" />
 </picture>
+
 </div>
