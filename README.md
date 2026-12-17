@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-v3.svg" alt="Anandaa" width="100%" />
+<img src="assets/hero-v4.svg" alt="Anandaa" width="100%" />
 
 <br>
 
@@ -11,7 +11,19 @@
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,prisma,git,figma&perline=14" alt="skills" />
 
+<br><br>
+
+<img src="assets/stats.svg" alt="stats" width="100%" />
+
 </div>
+
+## macOS apps
+
+<div align="center">
+<img src="assets/macos-apps.svg" alt="macOS menu bar apps" width="100%" />
+</div>
+
+[Bileg](https://github.com/4nand1/bileg) · [Shahagch](https://github.com/4nand1/shahagch) · [Usgeer](https://github.com/4nand1/usgeer) · [TextCrop](https://github.com/4nand1/textcrop) · [Mixi](https://github.com/4nand1/mixi) · [LockLyrics](https://github.com/4nand1/locklyrics-releases)
 
 ## Featured
 
