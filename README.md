@@ -20,7 +20,7 @@
 ## macOS apps
 
 <div align="center">
-<img src="assets/macos-apps.svg" alt="macOS menu bar apps" width="100%" />
+<img src="assets/macos-apps-v2.svg" alt="macOS menu bar apps" width="100%" />
 </div>
 
 [Bileg](https://github.com/4nand1/bileg) · [Shahagch](https://github.com/4nand1/shahagch) · [Usgeer](https://github.com/4nand1/usgeer) · [TextCrop](https://github.com/4nand1/textcrop) · [Mixi](https://github.com/4nand1/mixi) · [LockLyrics](https://github.com/4nand1/locklyrics-releases)
@@ -34,36 +34,36 @@
 <h3>MindMaze</h3>
 Promotes Mongolian cultural heritage through traditional puzzle games, with an interactive 3D landing page.<br>
 <sub>Next.js · TypeScript · Three.js</sub><br>
-<a href="https://mindmaze-navy.vercel.app">Live</a> · <a href="https://github.com/4nand1/MindMaze">Code</a>
+<a href="https://mindmaze-navy.vercel.app">Live</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://food-delivery-zeta-six.vercel.app"><img src="assets/food.jpg" alt="NomNom" /></a>
+<a href="https://food-delivery-zeta-six.vercel.app"><img src="assets/food.jpg" alt="NomNom Food Delivery" /></a>
 <h3>NomNom Food Delivery</h3>
 Food ordering app with a separate REST API, JWT auth and email notifications.<br>
 <sub>Next.js · Express · MongoDB · Zustand</sub><br>
-<a href="https://food-delivery-zeta-six.vercel.app">Live</a> · <a href="https://github.com/4nand1/food-delivery">Code</a>
+<a href="https://food-delivery-zeta-six.vercel.app">Live</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://results-five-iota.vercel.app"><img src="assets/results.jpg" alt="Olympiad" /></a>
+<a href="https://results-five-iota.vercel.app"><img src="assets/results.jpg" alt="Olympiad Results" /></a>
 <h3>Olympiad Results</h3>
 Dashboard of Mongolia's medals at international science olympiads, 2021–2025.<br>
 <sub>Next.js · TypeScript</sub><br>
-<a href="https://results-five-iota.vercel.app">Live</a> · <a href="https://github.com/4nand1/Results">Code</a>
+<a href="https://results-five-iota.vercel.app">Live</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ai-img-model.vercel.app"><img src="assets/aiimg.jpg" alt="AI tools" /></a>
+<a href="https://ai-img-model.vercel.app"><img src="assets/aiimg.jpg" alt="AI Food Tools" /></a>
 <h3>AI Food Tools</h3>
 Upload a food photo and AI detects the ingredients. Also generates images.<br>
 <sub>Next.js · Gemini API · Transformers.js</sub><br>
-<a href="https://ai-img-model.vercel.app">Live</a> · <a href="https://github.com/4nand1/AI_IMG_MODEL">Code</a>
+<a href="https://ai-img-model.vercel.app">Live</a>
 </td>
 </tr>
 </table>
 
 **More:**
-[Karaoke Booking](https://github.com/4nand1/Karaoke-Booking) (Next.js, Express, MongoDB, Stripe, Clerk, Leaflet) ·
+Karaoke Booking (Next.js, Express, MongoDB, Stripe, Clerk, Leaflet) ·
 [AI Quiz Generator](https://quiz-ai-generate.vercel.app) (Gemini, Prisma, PostgreSQL, Clerk)
 
 ## Activity
