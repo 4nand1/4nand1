@@ -1,6 +1,6 @@
 name: Generate arcade graphs
 on:
-  schedule: [{ cron: "0 0 * * *" }]
+  schedule: [{ cron: "17 * * * *" }]
   workflow_dispatch:
   push: { branches: [main] }
 permissions:
@@ -9,10 +9,18 @@ jobs:
   arcade:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
           games: 'pacman'
+      - name: Render stat tiles
+        run: |
+          sudo chown -R "$USER" dist
+          python3 scripts/stats.py
+        env:
+          OWNER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output

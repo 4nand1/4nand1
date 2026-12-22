@@ -9,7 +9,7 @@
 
 
 
-<img src="assets/stats-v2.svg" alt="2.1k contributions in the last 12 months, 6 macOS apps, 5 live web apps, 2 languages" width="100%" />
+<img src="https://raw.githubusercontent.com/4nand1/4nand1/output/stats.svg" alt="GitHub stats: contributions, macOS apps, live web apps, languages" width="100%" />
 
 
 
