@@ -21,21 +21,13 @@
 
 
 
-<img src="assets/sec-featured.svg" alt="02 Featured work" width="100%" />
-
-<img src="assets/featured.svg" alt="Featured web apps: MindMaze, NomNom Food Delivery, Olympiad Results, AI Food Tools" width="100%" />
-
-**Live:** [MindMaze](https://mindmaze-navy.vercel.app) · [NomNom Food Delivery](https://food-delivery-zeta-six.vercel.app) · [Olympiad Results](https://results-five-iota.vercel.app) · [AI Food Tools](https://ai-img-model.vercel.app) · [AI Quiz Generator](https://quiz-ai-generate.vercel.app)
-
-
-
-<img src="assets/sec-stack.svg" alt="03 Toolbox" width="100%" />
+<img src="assets/sec-stack-v2.svg" alt="02 Toolbox" width="100%" />
 
 <img src="assets/stack.svg" alt="Frontend: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, shadcn/ui. Backend: Node.js, Express, MongoDB, PostgreSQL, Prisma, GraphQL. Native: Swift. AI and tools: Gemini API, Transformers.js, Three.js, Git, Figma, Vercel" width="100%" />
 
 
 
-<img src="assets/sec-activity.svg" alt="04 Activity" width="100%" />
+<img src="assets/sec-activity-v2.svg" alt="03 Activity" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4nand1/4nand1/output/pacman-contribution-graph-dark.svg" />
