@@ -9,7 +9,7 @@
 
 
 
-<img src="https://raw.githubusercontent.com/4nand1/4nand1/output/stats.svg" alt="GitHub stats: contributions, macOS apps, live web apps, languages" width="100%" />
+<img src="https://raw.githubusercontent.com/4nand1/4nand1/output/stats.svg" alt="GitHub stats: contributions, macOS apps, languages" width="100%" />
 
 
 
